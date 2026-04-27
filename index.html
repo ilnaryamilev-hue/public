@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ильнар Башкир | Настоящий Башкир</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ПРЕЛОАДЕР (анимация загрузки) -->
+    <div id="preloader">
+        <img src="preloader.gif" alt="загрузка страницы, айе шулай">
+
+    </div>
+
+    <header class="header">
+        <div class="logo">ilnar<span class="logo-orange">↑</span>mishar</div>
+        <nav class="nav">
+            <a href="#about" class="nav-link">О себе</a>
+            <a href="#experience" class="nav-link">Опыт</a>
+            <a href="#education" class="nav-link">Образование</a>
+            <a href="#contact" class="nav-link">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- СЕКЦИЯ 1: О СЕБЕ (с фото и описанием) -->
+        <section id="about" class="about-section">
+            <div class="container about-container">
+                <img src="avatar.jpg" alt="Фото Ильнара" class="circular-image" onerror="this.src='https://via.placeholder.com/350x350?text=Ильнар+Башкир'">
+                <div class="about-text">
+                    <h3>Немного о себе</h3>
+                    <p>Меня зовут Ильнар, я Мишарин типтяр с 19-летним опытом. Специализируюсь на Чак-Чаке, кумысе и меде 🍯</p>
+                    <p>Моя философия: Жить по-татарски — не волноваться, не торопиться, и всё будет аллабирса 🤲</p>
+                    <!-- Кнопка вызова формы -->
+                    <button class="btn open-form-btn" id="openFormBtn">📩 Оставить заявку на чак-чак</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 2: ОПЫТ РАБОТЫ -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <h2 class="section-title dark-title">Опыт работы</h2>
+                <div class="experience-grid">
+                    <div class="exp-card">
+                        <div class="exp-year">2021 — наст. время</div>
+                        <h4>Продвигаю Башкортостан и Татарстан в народ</h4>
+                        <p>Управление отделом из 7 человек, запуск 15+ коров 🐄, рост рождаемости на 340% за год, внедрение сквозной аналитики и CRM-воронок.</p>
+                    </div>
+                    <div class="exp-card">
+                        <div class="exp-year">2018 — 2021</div>
+                        <h4>Просто башкир</h4>
+                        <p>Изучаю свою культуру и её особенности. Организация башкирских тусовок в Москве.</p>
+                    </div>
+                    <div class="exp-card">
+                        <div class="exp-year">2016 — 2018</div>
+                        <h4>Ученик жизни</h4>
+                        <p>Ни о чём не задумываясь, живу в кайф и наслаждаюсь каждым днём ✨</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 3: ОБРАЗОВАНИЕ -->
+        <section id="education" class="education-section">
+            <div class="container">
+                <h2 class="section-title light-title">Образование и курсы</h2>
+                <div class="education-wrapper">
+                    <div class="edu-block">
+                        <div class="edu-icon">🎓</div>
+                        <div class="edu-content">
+                            <h4>МГТУ им. Н.Э. Баумана</h4>
+                            <p>Факультет ИБМ, кафедра Финансы. Студент, учусь на специалиста.</p>
+                        </div>
+                    </div>
+                    <div class="edu-block">
+                        <div class="edu-icon">📖</div>
+                        <div class="edu-content">
+                            <h4>Изучал башкирский в школе</h4>
+                            <p>Ходил на башҡорт тусовки в Москве, познаю родной язык.</p>
+                        </div>
+                    </div>
+                    <div class="edu-block">
+                        <div class="edu-icon">🚀</div>
+                        <div class="edu-content">
+                            <h4>Знаком с бабушкой (әбей)</h4>
+                            <p>Начал понимать татарский с 2023 года. Әбейем миңа ярҙам итә!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ 4: КОНТАКТЫ -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title dark-title">Контактная информация</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <p><strong>📞 Телефон:</strong> <a href="tel:+79994567890">+7 (999) 456-78-90</a></p>
+                        <p><strong>✉️ Email:</strong> <a href="mailto:ilnaryamilev@gmail.com">ilnaryamilev@gmail.com</a></p>
+                        <p><strong>🕒 Время для связи:</strong> Пн–Пт, 10:00 – 20:00 (по МСК)</p>
+                        <p><strong>📍 Место работы:</strong> Полпредство Республики Башкортостан</p>
+                        <p><strong>🍯 Любимое блюдо:</strong> Чак-чак, вак-балиш, кыстыбый</p>
+                    </div>
+                    <div class="contact-map">
+                        <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Af7f9a89a78cd2c7f89a51c966b02526462896224551ad41c8225ea6ab5a2c7a9&amp;width=100%&amp;height=300&amp;lang=ru_RU&amp;scroll=true"></script>
+                        <p class="map-caption">📍 МГТУ им. Н.Э. Баумана — место силы башкир в Москве</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- МОДАЛЬНАЯ ФОРМА (всплывающее окно) -->
+    <div id="modalForm" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🍯 Заявка на чак-чак и консультацию</h2>
+                <span class="close-btn" id="closeFormBtn">&times;</span>
+            </div>
+            <form id="feedbackForm" method="post">
+                <!-- Поле 1: Имя -->
+                <div class="form-group">
+                    <label for="name">Ваше имя *</label>
+                    <input type="text" id="name" name="name" required placeholder="Рустем, Айгуль...">
+                </div>
+                
+                <!-- Поле 2: Телефон -->
+                <div class="form-group">
+                    <label for="phone">Телефон *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+7 (999) 123-45-67">
+                </div>
+                
+                <!-- Поле 3: Email -->
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                </div>
+                
+                <!-- Поле 4: Выбор услуги/продукта -->
+                <div class="form-group">
+                    <label for="service">Что вас интересует? *</label>
+                    <select id="service" name="service" required>
+                        <option value="">-- Выберите вариант --</option>
+                        <option value="chakchak">Хочу заказать чак-чак 🍯</option>
+                        <option value="kumys">Хочу кумыс 🥛</option>
+                        <option value="culture">Хочу узнать про башкирскую культуру</option>
+                        <option value="cooperation">Хочу сотрудничать с Полпредством</option>
+                        <option value="other">Другое (напишу в сообщении)</option>
+                    </select>
+                </div>
+                
+                <!-- Поле 5: Количество/бюджет -->
+                <div class="form-group">
+                    <label for="budget">Сколько килограмм чак-чака нужно? (примерно)</label>
+                    <input type="text" id="budget" name="budget" placeholder="2 кг, 5 кг...">
+                </div>
+                
+                <!-- Поле 6: Сообщение -->
+                <div class="form-group">
+                    <label for="message">Опишите вашу задачу или пожелание *</label>
+                    <textarea id="message" name="message" rows="3" required placeholder="Расскажите, что вам нужно..."></textarea>
+                </div>
+                
+                <!-- Поле 7: Откуда узнали -->
+                <div class="form-group">
+                    <label for="source">Откуда узнали обо мне?</label>
+                    <input type="text" id="source" name="source" placeholder="Instagram, знакомые, улица...">
+                </div>
+                
+                <button type="submit" class="btn submit-btn">📨 Отправить заявку</button>
+                <p class="form-note">* — обязательные поля. Аллабирса, всё получится! 🤲</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 год Ямилев Ильнар — Настоящий мишарин типтяр. Все права защищены.</p>
+            <p style="margin-top: 8px; font-size: 12px;">Теләкләр үтәлһен! ✨</p>
+        </div>
+    </footer>
+
+    <!-- Подключение JS -->
+    <script src="index.js"></script>
+</body>
+</html>
